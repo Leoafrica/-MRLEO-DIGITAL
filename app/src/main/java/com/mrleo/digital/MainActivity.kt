@@ -1,5 +1,6 @@
 package com.mrleo.digital
 
+import android.app.Activity
 import android.annotation.SuppressLint
 import android.content.ActivityNotFoundException
 import android.content.Intent
@@ -13,9 +14,8 @@ import android.webkit.WebResourceRequest
 import android.webkit.WebView
 import android.webkit.WebViewClient
 import android.widget.Toast
-import androidx.activity.ComponentActivity
 
-class MainActivity : ComponentActivity() {
+class MainActivity : Activity() {
     private lateinit var webView: WebView
     private val homeUrl = "https://mrleodigital.online"
     private val allowedHost = "mrleodigital.online"
